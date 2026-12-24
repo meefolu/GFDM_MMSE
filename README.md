@@ -1,5 +1,5 @@
 # Manuscript: Semi-analytical SINR characterisation for GFDM with mismatched MMSE detection over Rician fading channels
-## Author: Kayode Popoola, PhD
+## Author: Kayode Popoola
 
 
 Regenerates every table and data figure of the paper.
